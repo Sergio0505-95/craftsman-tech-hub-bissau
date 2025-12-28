@@ -1,0 +1,25 @@
+# Secrets
+.env
+*.secret
+*.key
+*.pem
+
+# Backup files
+*.tar.gz
+*.zip
+*.bak
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# Docker
+docker-data/
